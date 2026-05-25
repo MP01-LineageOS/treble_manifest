@@ -5,7 +5,7 @@ Manifest for treble gsi's.
 
 clone this repo in rom source.  
     
-    git clone https://github.com/chardidathing/treble_manifest.git .repo/local_manifests -b 15-los-qpr2
+    git clone https://github.com/MP01-LineageOS/treble_manifest.git .repo/local_manifests -b 15-los-qpr2
   
 
 ------------------------------------------------------
@@ -13,4 +13,3 @@ clone this repo in rom source.
 You can modify the dependencies and packages according to your wish.
 
 ------------------------------------------------------
-
